@@ -9,7 +9,7 @@
 
 Summary:	The LibGTop library
 Name:		%{pkgname}2
-Version:	2.41.4
+Version:	2.41.5
 Release:	1
 License:	GPLv2+
 Group:		System/Libraries
